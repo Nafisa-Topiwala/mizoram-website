@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mizoram — Call of the Fests</title>
+  <meta name="description" content="Mizoram Tourism: an offbeat cultural destination for curious travellers seeking meaningful experiences beyond conventional tourism.">
+  <meta name="theme-color" content="#221e1d">
+  <link rel="icon" href="assets/brand/logo-secondary.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- TEMPORARY web stand-ins: Jost (for Futura 100 ARM) and Lobster (base of Puan Display).
+       Replace with the licensed webfonts in assets/fonts/ — see css/main.css @font-face block. -->
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Lobster&display=swap" rel="stylesheet">
+  <!-- Baileywick JF Gothic (secondary brand face) via Adobe Fonts -->
+  <link rel="stylesheet" href="https://use.typekit.net/gur5msw.css">
+  <link rel="preload" href="assets/video/intro.mp4" as="video" type="video/mp4">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="is-intro">
+
+  <!-- ========== HEADER (appears after the portal) ========== -->
+  <header class="site-header" id="siteHeader" aria-label="Site">
+    <a class="site-header__logo" href="#top" aria-label="Mizoram Tourism — back to top">
+      <img src="assets/brand/logo-primary.svg" alt="Mizo" width="106" height="43">
+    </a>
+    <nav class="site-header__nav" aria-label="Sections">
+      <a href="#map">Map</a>
+      <a href="#culture">Culture</a>
+      <a href="#brandbook">Brandbook</a>
+      <a href="#showcase">Showcase</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== STAGE 1 · OPENING + LOGO PORTAL ========== -->
+    <section class="portal" id="portal" aria-label="Mizoram Tourism opening">
+      <div class="portal__stage" id="portalStage">
+
+        <!-- Layer 1: landscape revealed through the O -->
+        <div class="portal__land" id="portalLand" aria-hidden="true">
+          <img src="assets/img/05.webp" alt="" id="portalLandImg">
+        </div>
+
+        <!-- Layer 2: cream field + logo, with the O's inner diamond cut out as the portal -->
+        <svg class="portal__svg" id="portalSvg" aria-hidden="true" preserveAspectRatio="none">
+          <defs>
+            <mask id="oHole" maskUnits="userSpaceOnUse">
+              <rect id="maskBg" x="0" y="0" width="100%" height="100%" fill="#fff"/>
+              <!-- Inner diamond of the logo's O — coordinates taken from the brandbook vector (logo units) -->
+              <polygon class="js-o" fill="#000" points="186.12,48.74 196.91,59.55 186.14,69.77 175.27,59.53"/>
+            </mask>
+          </defs>
+          <rect id="creamField" x="0" y="0" width="100%" height="100%" mask="url(#oHole)"/>
+          <polygon id="holeFill" class="js-o" points="186.12,48.74 196.91,59.55 186.14,69.77 175.27,59.53"/>
+          <g id="logoG" class="js-o">
+            <path fill="#221e1d" d="M109.58 25.01L102.46 17.89L95.33 25.01L102.46 32.14L109.58 25.01Z"/>
+            <path fill="#bf202a" d="M108.10 43.49L102.48 35.86L96.68 43.49L96.68 56.18L108.10 46.50L108.10 43.49Z"/>
+            <path fill="#f8db07" d="M108.10 46.50L96.68 56.18L96.68 57.93L108.10 48.14L108.10 46.50Z"/>
+            <path fill="#bf202a" d="M96.68 81.37L108.10 81.37L108.10 68.30L96.68 77.97L96.68 81.37Z"/>
+            <path fill="#f8db07" d="M96.68 76.28L96.68 77.98L108.10 68.30L108.10 66.49L96.68 76.28Z"/>
+            <path fill="#221e1d" d="M108.10 48.14L96.68 57.93L96.68 76.28L108.10 66.49L108.10 48.14Z"/>
+            <path fill="#bf202a" d="M0.96 81.37L17.46 0.38L44.36 58.92L72.23 0.38L87.05 81.37L74.92 81.37L67.35 35.89L44.16 84.83L21.62 35.85L13.19 81.37L0.96 81.37Z"/>
+            <path fill="#221e1d" d="M18.06 81.30L23.30 53.52L37.24 81.15L18.06 81.30Z"/>
+            <path fill="#f8db07" d="M18.06 81.29L19.58 73.29L25.98 81.25L18.06 81.29Z"/>
+            <path fill="#221e1d" d="M70.27 81.17L65.04 53.40L51.09 81.02L70.27 81.17Z"/>
+            <path fill="#f8db07" d="M70.22 81.15L68.70 73.14L62.30 81.11L70.22 81.15Z"/>
+            <path fill="#bf202a" d="M195.77 58.41L210.06 58.41L187.18 35.49L187.18 49.80L195.77 58.41Z"/>
+            <path fill="#221e1d" d="M185.12 49.74L185.12 35.40L161.97 58.41L176.39 58.41L185.12 49.74Z"/>
+            <path fill="#221e1d" d="M195.95 60.47L187.18 68.78L187.18 82.15L210.04 60.47L195.95 60.47Z"/>
+            <path fill="#bf202a" d="M176.27 60.47L162.09 60.47L185.12 82.16L185.12 68.81L176.27 60.47Z"/>
+            <path fill="#f8db07" d="M186.12 48.74L187.18 49.80L187.18 35.49L186.11 34.41L185.12 35.40L185.12 49.74L186.12 48.74Z"/>
+            <path fill="#f8db07" d="M186.14 69.77L185.12 68.81L185.12 82.16L186.15 83.13L187.18 82.15L187.18 68.78L186.14 69.77Z"/>
+            <path fill="#f8db07" d="M175.27 59.53L176.39 58.41L161.97 58.41L160.97 59.41L162.09 60.47L176.27 60.47L175.27 59.53Z"/>
+            <path fill="#f8db07" d="M196.91 59.55L195.95 60.47L210.04 60.47L211.11 59.46L210.06 58.41L195.77 58.41L196.91 59.55Z"/>
+            <path fill="#bf202a" d="M163.07 35.31L140.02 35.31L151.38 43.47L163.07 35.31Z"/>
+            <path fill="#221e1d" d="M138.15 80.47L151.17 71.42L135.21 71.38L164.29 36.20L151.36 45.23L138.14 35.72L128.04 45.25L143.97 45.25L116.23 78.83L125.73 71.41L138.15 80.47Z"/>
+            <path fill="#bf202a" d="M139.25 81.45L165.37 81.49L165.37 81.42L153.03 71.88L139.25 81.45Z"/>
+            <path fill="#bf202a" d="M114.08 35.31L126.40 44.83L136.48 35.31L114.08 35.31Z"/>
+            <path fill="#bf202a" d="M115.26 81.42L137.05 81.45L125.76 73.22L115.26 81.42Z"/>
+            <path fill="#f8db07" d="M151.36 45.23L164.29 36.20L165.04 35.31L163.07 35.31L151.38 43.47L140.02 35.31L136.48 35.31L126.40 44.82L126.94 45.25L128.04 45.25L138.14 35.72L151.36 45.23Z"/>
+            <path fill="#f8db07" d="M152.43 71.42L151.18 71.42L138.15 80.47L125.73 71.41L116.24 78.83L114.10 81.41L115.26 81.42L125.76 73.22L137.05 81.45L139.25 81.45L153.03 71.88L152.43 71.42Z"/>
+          </g>
+        </svg>
+
+        <!-- Layer 3: the supplied opening animation (textile → M → logo), played as-is -->
+        <video class="portal__video" id="introVideo" src="assets/video/intro.mp4"
+               muted playsinline preload="auto" aria-label="Opening animation: a Mizo textile pattern forms the letter M and reveals the Mizo logo"></video>
+
+        <!-- Arrival copy, revealed once the camera is through the O -->
+        <div class="portal__arrival" id="portalArrival">
+          <p class="eyebrow">Mizoram, North-East India</p>
+          <h1 class="portal__title">Beyond the familiar<br>tourist trails.</h1>
+          <p class="portal__lede">A land of rolling hills, winding roads and traditions that continue to thrive through generations.</p>
+        </div>
+
+        <!-- Controls -->
+        <div class="intro-controls" id="introControls">
+          <button class="chip" id="soundBtn" type="button" aria-pressed="false">
+            <span class="chip__dot" aria-hidden="true"></span><span class="js-label">Sound off</span>
+          </button>
+          <button class="chip" id="skipBtn" type="button">Skip intro</button>
+        </div>
+        <div class="scroll-cue" id="scrollCue" aria-hidden="true">
+          <span>Scroll to enter Mizoram</span>
+          <i></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STAGE 2 · INTERACTIVE MAP (next stage) ========== -->
+    <section class="explore band-top" id="map" aria-labelledby="exploreTitle">
+      <div class="explore__intro">
+        <div>
+          <p class="eyebrow">Explore the land</p>
+          <h2 class="display" id="exploreTitle">Ridges, rivers and<br>roads less travelled.</h2>
+        </div>
+        <p class="explore__lede">Drag to explore the hills of Mizoram in 3D. Tap a marker for a place, or follow the train, plane and road routes into the state.</p>
+      </div>
+
+      <div class="mapframe" id="mapFrame">
+        <div class="mapframe__canvas" id="mapCanvas" role="region" aria-label="Interactive 3D map of Mizoram"></div>
+
+        <div class="mapframe__loading" id="mapLoading" aria-live="polite">
+          <span class="mapframe__spinner" aria-hidden="true"></span>
+          <span class="js-msg">Loading terrain…</span>
+        </div>
+
+        <!-- Search + filters -->
+        <div class="mapui mapui--search">
+          <label class="visually-hidden" for="mapSearch">Search destinations</label>
+          <div class="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>
+            <input id="mapSearch" type="search" placeholder="Search places or districts" autocomplete="off"
+                   role="combobox" aria-expanded="false" aria-controls="mapResults" aria-autocomplete="list">
+          </div>
+          <ul class="search__results" id="mapResults" role="listbox" data-lenis-prevent hidden></ul>
+          <div class="filters" id="mapFilters" role="group" aria-label="Filter by category"></div>
+        </div>
+
+        <!-- Getting here -->
+        <div class="mapui mapui--routes" role="group" aria-label="Ways to reach Mizoram">
+          <span class="mapui__label">Getting here</span>
+          <button type="button" class="routebtn" data-route="train" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-train"/></svg>Train</button>
+          <button type="button" class="routebtn" data-route="flight" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plane"/></svg>Flight</button>
+          <button type="button" class="routebtn" data-route="road" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-car"/></svg>Road</button>
+        </div>
+
+        <!-- Map controls -->
+        <div class="mapui mapui--controls" role="group" aria-label="Map controls">
+          <button type="button" class="ctl" id="ctlZoomIn" aria-label="Zoom in">+</button>
+          <button type="button" class="ctl" id="ctlZoomOut" aria-label="Zoom out">−</button>
+          <button type="button" class="ctl" id="ctlNorth" aria-label="Reset bearing to north"><span class="ctl__compass" id="ctlCompass">N</span></button>
+          <button type="button" class="ctl" id="ctl3d" aria-pressed="true" aria-label="Toggle 3D terrain">3D</button>
+          <button type="button" class="ctl" id="ctlReset" aria-label="Reset map view">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
+          <button type="button" class="ctl" id="ctlExpand" aria-label="Expand map to full screen">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+        </div>
+
+        <button type="button" class="mapclose" id="mapClose" aria-label="Close expanded map">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+
+        <!-- Info card (destination or route) -->
+        <aside class="infocard" id="infoCard" aria-live="polite" data-lenis-prevent hidden>
+          <button type="button" class="infocard__close" id="infoClose" aria-label="Close details">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+          <div class="infocard__body" id="infoBody"></div>
+        </aside>
+
+        <p class="mapframe__credit" id="mapCredit"></p>
+      </div>
+    </section>
+
+    <!-- Icon sprites (route vehicles) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="ico-train" viewBox="0 0 24 24"><path d="M7 3h10a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zm-1 4v4h12V7H6zm2 8.5a1.5 1.5 0 1 0 0-.01zm8 0a1.5 1.5 0 1 0 0-.01zM8 18l-2 3h2l1.5-2h5L16 21h2l-2-3z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="ico-plane" viewBox="0 0 24 24"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="ico-car" viewBox="0 0 24 24"><path d="M5 11l1.6-4.3A2 2 0 0 1 8.5 5.4h7a2 2 0 0 1 1.9 1.3L19 11a2 2 0 0 1 2 2v4h-2v2h-3v-2H8v2H5v-2H3v-4a2 2 0 0 1 2-2zm2.2 0h9.6l-1.2-3.4H8.4zM6.5 15a1.3 1.3 0 1 0 0-.01zm11 0a1.3 1.3 0 1 0 0-.01z" fill="currentColor" stroke="none"/></symbol>
+    </svg>
+
+    <!-- ========== STAGE 3 · CULTURE ========== -->
+    <section class="culture" id="culture" aria-labelledby="cultureTitle">
+
+      <!-- Opener -->
+      <header class="cx-open band-top">
+        <div class="cx-open__text">
+          <p class="eyebrow">Culture &amp; heritage</p>
+          <h2 class="cx-open__title display" id="cultureTitle">
+            <span class="cx-line"><span>More Than Mountains.</span></span>
+            <span class="cx-line"><span>A Living Culture.</span></span>
+          </h2>
+          <p class="cx-open__lede reveal">Mizo life still moves to the rhythm of the hills: a farming year marked by festivals, a dance played on bamboo, cloth woven on the loom at home, and a village spirit that puts the community first.</p>
+        </div>
+        <figure class="cx-open__photo reveal">
+          <div class="cx-media cx-media--wide"><img src="assets/img/cheraw-opener.jpg" alt="Cheraw dancers in striped puan and feathered headdresses step between bamboo poles held by kneeling men, under tall trees" width="678" height="452" loading="lazy" decoding="async"></div>
+          <figcaption class="cx-credit">Cheraw, the Mizo bamboo dance</figcaption>
+        </figure>
+        <nav class="cx-index reveal" aria-label="Culture chapters">
+          <a href="#cx-festivals"><b>01</b> Festivals</a>
+          <a href="#cx-cheraw"><b>02</b> Cheraw &amp; music</a>
+          <a href="#cx-puan"><b>03</b> Puan &amp; weaving</a>
+          <a href="#cx-bamboo"><b>04</b> Bamboo</a>
+          <a href="#cx-food"><b>05</b> Food &amp; community</a>
+        </nav>
+      </header>
+
+      <!-- 01 Festivals -->
+      <article class="cx-chapter cx-festivals" id="cx-festivals" aria-labelledby="cxFestTitle">
+        <div class="cx-head">
+          <span class="cx-num" aria-hidden="true">01</span>
+          <div>
+            <p class="eyebrow">Festivals</p>
+            <h3 class="display cx-h" id="cxFestTitle">Three <em>kuts</em>, one farming year.</h3>
+          </div>
+          <p class="cx-lede reveal">A <em>kut</em> is a festival. The three great Mizo kuts follow the cycle of <em>jhum</em> (shifting) cultivation on the hill slopes — clearing, the first maize, and the rice harvest.</p>
+        </div>
+
+        <ol class="cx-year reveal" aria-label="Festival calendar">
+          <li style="--m:2">Mar<span>Chapchar Kut</span></li>
+          <li style="--m:7.5">Aug–Sep<span>Mim Kut</span></li>
+          <li style="--m:11">Dec<span>Pawl Kut</span></li>
+        </ol>
+
+        <div class="cx-fests">
+          <figure class="cx-fest reveal">
+            <div class="cx-media cx-media--tall"><img src="assets/img/chapchar-cheraw.jpg" alt="Girls in white and black-striped puan dance Cheraw between bamboo poles as a crowd with umbrellas watches from the hillside" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <p class="cx-fest__when">March · spring</p>
+              <h4>Chapchar Kut</h4>
+              <p>Held once the forest has been cut for new jhum fields and left to dry before burning. Today it is Mizoram’s biggest public celebration, with Cheraw and other dances in Aizawl and across the state.</p>
+              <small class="cx-credit">Cheraw before a hillside crowd</small>
+            </figcaption>
+          </figure>
+          <figure class="cx-fest reveal">
+            <div class="cx-media cx-media--tall"><img src="assets/img/03.jpeg" alt="A young woman and man in traditional puan walking across a festival ground in front of a seated crowd" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <p class="cx-fest__when">August–September · maize</p>
+              <h4>Mim Kut</h4>
+              <p>The maize festival, after the maize is gathered. It is a festival of remembrance: the first fruits of the harvest are set aside in memory of family members who have died.</p>
+              <small class="cx-credit">Festival dress, Mizoram</small>
+            </figcaption>
+          </figure>
+          <figure class="cx-fest reveal">
+            <div class="cx-media cx-media--tall"><img src="assets/img/pawl-kut-drums.jpg" alt="A line of young men in yellow headbands and feathered headdresses carrying long wooden drums in procession" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <p class="cx-fest__when">December · rice harvest</p>
+              <h4>Pawl Kut</h4>
+              <p><em>Pawl</em> means straw: this is the harvest festival, held once the rice is in. It is a time of thanksgiving and shared feasting before the new year’s work begins.</p>
+              <small class="cx-credit">Drummers in procession at Pawl Kut</small>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 02 Cheraw & music -->
+      <article class="cx-chapter cx-cheraw" id="cx-cheraw" aria-labelledby="cxCherawTitle">
+        <div class="cx-split">
+          <figure class="cx-split__media reveal">
+            <div class="cx-media cx-media--portrait"><img src="assets/img/01.jpeg" alt="Women in red-and-black puan and feathered headdresses dance between bamboo poles held by kneeling men" loading="lazy" decoding="async"></div>
+          </figure>
+          <div class="cx-split__text">
+            <span class="cx-num" aria-hidden="true">02</span>
+            <p class="eyebrow">Cheraw &amp; music</p>
+            <h3 class="display cx-h" id="cxCherawTitle">A dance played on bamboo.</h3>
+            <p class="reveal">In Cheraw, men kneel facing each other holding pairs of long bamboo staves over two poles on the ground. They clap the staves open and shut in rhythm while women in puan step in and out between them — one mistimed step and the bamboo closes.</p>
+            <p class="reveal">No one is sure where the dance began; it may have travelled with the ancestors of the Mizo from further east. Today it is the signature of Chapchar Kut and of celebrations across Mizoram.</p>
+
+            <div class="cx-bamboo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+
+        <div class="cx-instruments">
+          <figure class="cx-instruments__media reveal">
+            <div class="cx-media cx-media--portrait"><img src="assets/img/web/instruments.jpg" alt="Display case of Mizo folk musical instruments: a drum, bamboo pipes, gongs and wooden sticks" loading="lazy" decoding="async"></div>
+            <figcaption class="cx-credit">Mizo folk instruments, Mizoram State Museum · Photo: <a href="https://commons.wikimedia.org/wiki/File:Mizoram_State_Museum_-_6.jpg" target="_blank" rel="noopener">Irina Gelbukh</a>, CC BY-SA 4.0</figcaption>
+          </figure>
+          <dl class="cx-defs reveal">
+            <div><dt>Khuang</dt><dd>The drum: a hollowed tree trunk with animal hide stretched over the ends.</dd></div>
+            <div><dt>Darbu</dt><dd>A set of three brass gongs of different sizes, played together.</dd></div>
+            <div><dt>Bamboo</dt><dd>In Cheraw the clapping staves themselves keep the beat; drum and gongs are sometimes added.</dd></div>
+          </dl>
+          <figure class="cx-instruments__wide reveal">
+            <div class="cx-media cx-media--wide"><img src="assets/img/04.jpg" alt="Dancers in feathered headdresses leaping in the air beside a large drum" loading="lazy" decoding="async"></div>
+            <figcaption class="cx-credit">Traditional dance with drum</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 03 Puan & weaving -->
+      <article class="cx-chapter cx-puan" id="cx-puan" aria-labelledby="cxPuanTitle">
+        <div class="cx-head">
+          <span class="cx-num" aria-hidden="true">03</span>
+          <div>
+            <p class="eyebrow">Puan &amp; weaving</p>
+            <h3 class="display cx-h" id="cxPuanTitle">Stories woven thread by thread.</h3>
+          </div>
+          <p class="cx-lede reveal">The <em>puan</em> is the Mizo wrap-around cloth. It is traditionally woven at home on a loin loom, the weaver’s body holding the warp taut, and its patterns say what the occasion is.</p>
+        </div>
+
+        <div class="cx-puan__grid">
+          <figure class="cx-puan__weaver reveal">
+            <div class="cx-media cx-media--portrait"><img src="assets/img/weaving.jpeg" alt="An older woman weaving a brightly striped cloth at a loom" loading="lazy" decoding="async"></div>
+          </figure>
+          <figure class="cx-puan__look reveal"><div class="cx-media cx-media--portrait"><img src="assets/img/fashion.jpg" alt="A woman in a red-patterned puan and headdress walking along a tree-lined road" loading="lazy" decoding="async"></div></figure>
+          <figure class="cx-puan__look reveal"><div class="cx-media cx-media--portrait"><img src="assets/img/fashion-2.jpg" alt="A woman in a black-and-white puan and silver headdress in a forest" loading="lazy" decoding="async"></div></figure>
+          <figure class="cx-puan__look reveal"><div class="cx-media cx-media--portrait"><img src="assets/img/fashion-3.jpg" alt="A woman in a pink-and-black puan standing on a lawn" loading="lazy" decoding="async"></div></figure>
+        </div>
+
+        <div class="cx-weaves reveal">
+          <p class="eyebrow">Five weaves with Geographical Indication status</p>
+          <ul>
+            <li><b>Puanchei</b><span>The most colourful and best-loved puan, worn for festivals and weddings.</span></li>
+            <li><b>Ngotekherh</b><span>A striped puan once called <em>puanhruih</em>, part of everyday Mizo dress.</span></li>
+            <li><b>Hmaram</b><span>A narrow weave, among the oldest patterned cloths.</span></li>
+            <li><b>Pawndum</b><span>Traditionally linked with mourning and worn at funerals.</span></li>
+            <li><b>Tawlhlohpuan</b><span>A cloth of courage, once reserved for those who had shown great valour.</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 04 Bamboo -->
+      <article class="cx-chapter cx-bamboo-ch" id="cx-bamboo" aria-labelledby="cxBambooTitle">
+        <div class="cx-head">
+          <span class="cx-num" aria-hidden="true">04</span>
+          <div>
+            <p class="eyebrow">Bamboo architecture &amp; crafts</p>
+            <h3 class="display cx-h" id="cxBambooTitle">Built from the hillside.</h3>
+          </div>
+          <p class="cx-lede reveal">Bamboo forest covers a large part of Mizoram, and for generations it has been the material of everyday life: walls, floors, baskets, water pipes — and the staves of Cheraw.</p>
+        </div>
+
+        <div class="cx-mosaic">
+          <figure class="cx-mosaic__a reveal">
+            <div class="cx-media"><img src="assets/img/web/zawlbuk.jpg" alt="A reconstructed zawlbuk: a long thatched hut with bamboo walls and a raised log floor, surrounded by trees" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <h4>Zawlbuk</h4>
+              <p>The bachelors’ house at the heart of the old village, where young men slept, learned discipline and stood ready to help. This reconstruction stands at Reiek.</p>
+              <small class="cx-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Zawlbuk_in_Reiek.jpg" target="_blank" rel="noopener">अजीत कुमार तिवारी</a>, CC0</small>
+            </figcaption>
+          </figure>
+          <figure class="cx-mosaic__b reveal">
+            <div class="cx-media"><img src="assets/img/web/house-model.jpg" alt="Museum model of a Mizo house raised on stilts with a thatched roof and a log ladder" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <h4>Houses on stilts</h4>
+              <p>On steep slopes, homes were raised on posts, with woven bamboo walls and thatched roofs.</p>
+              <small class="cx-credit">Model, Mizoram State Museum · Photo: <a href="https://commons.wikimedia.org/wiki/File:Mizoram_State_Museum_-_1.jpg" target="_blank" rel="noopener">Irina Gelbukh</a>, CC BY-SA 4.0</small>
+            </figcaption>
+          </figure>
+          <figure class="cx-mosaic__c reveal">
+            <div class="cx-media"><img src="assets/img/web/zawlbuk-1800s.jpg" alt="Black-and-white photograph of a large thatched zawlbuk on stilts on an open hillside" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small class="cx-credit">A zawlbuk, late 1800s · Photo: <a href="https://commons.wikimedia.org/wiki/File:An_image_of_a_Zawlbuk.jpg" target="_blank" rel="noopener">John Shakespear</a>, public domain</small>
+            </figcaption>
+          </figure>
+          <figure class="cx-mosaic__d reveal">
+            <div class="cx-media"><img src="assets/img/falkawn.jpg" alt="Villagers gathered in front of traditional thatched houses at the Falkawn heritage village" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small class="cx-credit">Zokhua heritage village, Falkawn</small>
+            </figcaption>
+          </figure>
+        </div>
+
+        <aside class="cx-note reveal">
+          <h4>Mautam</h4>
+          <p>One bamboo species, <em>Melocanna baccifera</em>, flowers all at once roughly every 48–50 years. The seed brings a surge of rats that has caused famines in the past; the most recent flowering was in 2006–08.</p>
+        </aside>
+      </article>
+
+      <!-- 05 Food & community -->
+      <article class="cx-chapter cx-food" id="cx-food" aria-labelledby="cxFoodTitle">
+        <div class="cx-split cx-split--rev">
+          <div class="cx-split__text">
+            <span class="cx-num" aria-hidden="true">05</span>
+            <p class="eyebrow">Food &amp; community</p>
+            <h3 class="display cx-h" id="cxFoodTitle">A table for the whole village.</h3>
+            <p class="reveal">Mizo food is simple and seasonal: rice at every meal, with <em>bai</em> — boiled vegetables, sometimes cooked with smoked meat — and smoked pork (<em>vawksa rep</em>) and a fiery chilli relish (<em>hmarcha rawt</em>) on the side.</p>
+            <dl class="cx-defs cx-defs--inline reveal">
+              <div><dt>Bai</dt><dd>Boiled vegetables, the everyday dish</dd></div>
+              <div><dt>Vawksa rep</dt><dd>Smoked pork</dd></div>
+              <div><dt>Hmarcha rawt</dt><dd>Chilli relish</dd></div>
+            </dl>
+          </div>
+          <figure class="cx-split__media reveal">
+            <div class="cx-media cx-media--wide"><img src="assets/img/web/mizo-food.jpg" alt="A table crowded with bowls of rice, boiled greens, meat curries and chilli relish" loading="lazy" decoding="async"></div>
+            <figcaption class="cx-credit">A Mizo meal · Photo: <a href="https://commons.wikimedia.org/wiki/File:Mizo_food.jpg" target="_blank" rel="noopener">Coolcolney</a>, CC BY-SA 4.0</figcaption>
+          </figure>
+        </div>
+
+        <div class="cx-tlawm">
+          <figure class="cx-tlawm__img reveal">
+            <div class="cx-media"><img src="assets/img/12.webp" alt="Brightly painted houses stacked up a hillside in Aizawl" loading="lazy" decoding="async"></div>
+            <figcaption class="cx-credit">Hillside homes, Aizawl</figcaption>
+          </figure>
+          <blockquote class="cx-tlawm__quote reveal">
+            <p class="cx-tlawm__word" lang="lus">Tlawmngaihna</p>
+            <p>The Mizo code of selflessness has no direct English translation. It means being considerate, generous and ready to help — whether that is a neighbour building a house or a whole village turning out for a funeral.</p>
+            <p>That spirit runs through the <b>Young Mizo Association</b>, founded on 15 June 1935, whose local branches still organise community work across Mizoram.</p>
+          </blockquote>
+        </div>
+
+        <div class="cx-outro reveal">
+          <p>Ready to find these places?</p>
+          <a class="cx-btn" href="#map">Explore the map <span aria-hidden="true">↑</span></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========== STAGE 4 · BRANDBOOK ========== -->
+    <section class="bb" id="brandbook" aria-labelledby="bbTitle">
+      <div class="bb__text">
+        <p class="eyebrow">The brandbook</p>
+        <h2 class="display bb__title" id="bbTitle">Every colour, curve and stitch — in one book.</h2>
+        <p class="bb__lede">The Mizo identity guidelines: logo, colour, typography, the graphic language drawn from the puan, and how it all comes together in print and campaign. Open it and turn the pages.</p>
+        <div class="bb__actions">
+          <button class="cx-btn" type="button" data-open-book>Open the brandbook</button>
+          <a class="bb__dl" href="assets/book/brandbook.pdf" download="Mizo-Brand-Guidelines.pdf">Download PDF <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="bb__meta">44 pages · Designed by Nafisa Topiwala</p>
+      </div>
+
+      <div class="bb__stage">
+        <button class="book3d" type="button" data-open-book aria-label="Open the brandbook (44 pages)">
+          <span class="book3d__body">
+            <span class="book3d__first"><img src="assets/book/pages/p03.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="book3d__cover">
+              <span class="book3d__face"><img src="assets/book/cover-800.webp" alt="" decoding="async"></span>
+              <span class="book3d__inside"><img src="assets/book/pages/p02.webp" alt="" loading="lazy" decoding="async"></span>
+            </span>
+          </span>
+          <span class="book3d__shadow" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Flipbook modal -->
+    <div class="flip" id="flip" role="dialog" aria-modal="true" aria-labelledby="flipTitle" hidden>
+      <div class="flip__backdrop" data-close-book></div>
+      <div class="flip__bar">
+        <p class="flip__title" id="flipTitle">Mizo · Brand Guidelines</p>
+        <p class="flip__count" id="flipCount" aria-live="polite">Cover</p>
+        <div class="flip__tools">
+          <button type="button" class="flip__tool" id="flipCover">Back to cover</button>
+          <a class="flip__tool" href="assets/book/brandbook.pdf" download="Mizo-Brand-Guidelines.pdf">PDF ↓</a>
+          <button type="button" class="flip__close" data-close-book aria-label="Close the brandbook">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="flip__stage">
+        <button type="button" class="flip__nav flip__nav--prev" id="flipPrev" aria-label="Previous page"><span aria-hidden="true">‹</span></button>
+        <div class="flip__book" id="flipBook"></div>
+        <button type="button" class="flip__nav flip__nav--next" id="flipNext" aria-label="Next page"><span aria-hidden="true">›</span></button>
+        <div class="flip__loading" id="flipLoading"><span></span>Opening the book…</div>
+      </div>
+      <p class="flip__hint">Drag a corner, click a page or use ← → keys</p>
+    </div>
+
+    <!-- ========== STAGE 5 · BRAND APPLICATIONS & CAMPAIGN ========== -->
+    <section class="sc" id="showcase" aria-labelledby="scTitle">
+      <header class="sc-intro band-top">
+        <p class="eyebrow">Brand applications &amp; campaign</p>
+        <h2 class="display sc-intro__title" id="scTitle">The identity, out in the world.</h2>
+        <p class="sc-intro__lede">From the first business card to a billboard over the highway, every piece carries the same red, the same M and the same woven rhythm. Tap any design to see it larger.</p>
+      </header>
+
+      <!-- Stationery -->
+      <div class="sc-block sc-stationery">
+        <div class="sc-label">
+          <span class="sc-label__n">A</span>
+          <h3>Stationery</h3>
+          <p>Business cards, letterheads and envelopes extend the identity across official correspondence — logo, typography, colour and graphic elements used consistently.</p>
+        </div>
+        <div class="sc-stationery__grid">
+          <button class="sc-zoom sc-st-a" type="button" data-full="assets/showcase/business-cards.webp" data-cap="Business cards">
+            <img src="assets/showcase/business-cards.webp" alt="Mizo business cards: a cream card with the logo and a red card with ticket-booking contact details, on red woven fabric" loading="lazy" decoding="async">
+          </button>
+          <button class="sc-zoom sc-st-b" type="button" data-full="assets/showcase/letterhead-set.webp" data-cap="Letterhead and envelopes">
+            <img src="assets/showcase/letterhead-set.webp" alt="Mizo letterhead with matching envelopes" loading="lazy" decoding="async">
+          </button>
+          <div class="sc-st-c">
+            <button class="flipcard" type="button" aria-pressed="false" aria-label="Business card — show the back">
+              <span class="flipcard__inner" style="--ar: 570 / 326">
+                <img class="flipcard__front" src="assets/showcase/card-front.webp" alt="Business card front: Mizo logo on cream" loading="lazy" decoding="async">
+                <img class="flipcard__back" src="assets/showcase/card-back.webp" alt="Business card back: Book your Tickets, with phone, website, email and a QR code" loading="lazy" decoding="async">
+              </span>
+            </button>
+            <p class="sc-hint">Turn the card <span aria-hidden="true">↻</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Festival passes -->
+      <div class="sc-block sc-fest">
+        <div class="sc-label">
+          <span class="sc-label__n">B</span>
+          <h3>Festival tickets &amp; wristbands</h3>
+          <p>Entry passes and wristbands bring the identity into the celebrations themselves — and go home with visitors as a keepsake.</p>
+        </div>
+        <div class="sc-fest__grid">
+          <button class="sc-zoom sc-fe-a" type="button" data-full="assets/showcase/ticket-hand.webp" data-cap="Pawl Kut 2026 festival entry pass">
+            <img src="assets/showcase/ticket-hand.webp" alt="A hand tearing the stub off a red Pawl Kut 2026 festival entry pass" loading="lazy" decoding="async">
+          </button>
+          <button class="sc-zoom sc-fe-b" type="button" data-full="assets/showcase/wristbands.webp" data-cap="Festival wristbands">
+            <img src="assets/showcase/wristbands.webp" alt="Several hands joined, wearing woven Mizo festival wristbands in red, black and yellow" loading="lazy" decoding="async">
+          </button>
+          <div class="sc-fe-c">
+            <button class="flipcard flipcard--ticket" type="button" aria-pressed="false" aria-label="Festival ticket — show the back">
+              <span class="flipcard__inner" style="--ar: 684 / 260">
+                <img class="flipcard__front" src="assets/showcase/ticket-front.webp" alt="Ticket front: Mizo logo and Call of the Fests on red with sunburst motifs" loading="lazy" decoding="async">
+                <img class="flipcard__back" src="assets/showcase/ticket-back.webp" alt="Ticket back: Mizoram Pawl Kut 2026 festival entry pass with pass details and QR code" loading="lazy" decoding="async">
+              </span>
+            </button>
+            <p class="sc-hint">Turn the ticket <span aria-hidden="true">↻</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Merchandise -->
+      <div class="sc-block sc-merch">
+        <div class="sc-label">
+          <span class="sc-label__n">C</span>
+          <h3>Merchandise</h3>
+          <p>Everyday essentials and travel gear drawn from Mizo patterns — functional keepsakes that let visitors carry a piece of Mizoram with them.</p>
+        </div>
+        <ul class="sc-merch__grid">
+          <li><button class="sc-zoom" type="button" data-full="assets/showcase/hoodie-cream.webp" data-cap="Cream hoodie with the sunburst M"><img src="assets/showcase/hoodie-cream.webp" alt="Back of a cream hoodie printed with the red sunburst M motif" loading="lazy" decoding="async"></button><span>Hoodie · cream</span></li>
+          <li><button class="sc-zoom" type="button" data-full="assets/showcase/hoodie-black.webp" data-cap="Black hoodie with puan-pattern sleeves"><img src="assets/showcase/hoodie-black.webp" alt="Black hoodie with the Mizo logo on the chest and red pattern down the sleeves" loading="lazy" decoding="async"></button><span>Hoodie · black</span></li>
+          <li><button class="sc-zoom" type="button" data-full="assets/showcase/bottle.webp" data-cap="Water bottle"><img src="assets/showcase/bottle.webp" alt="Cream water bottle with the Mizo logo and M-pattern bands" loading="lazy" decoding="async"></button><span>Bottle</span></li>
+          <li><button class="sc-zoom" type="button" data-full="assets/showcase/backpack.webp" data-cap="Travel backpack"><img src="assets/showcase/backpack.webp" alt="Red and black backpack with the Mizo logo and a woven-pattern front pocket" loading="lazy" decoding="async"></button><span>Backpack</span></li>
+          <li><button class="sc-zoom" type="button" data-full="assets/showcase/magnet.webp" data-cap="Diamond souvenir magnet"><img src="assets/showcase/magnet.webp" alt="Diamond-shaped souvenir showing Cheraw dancers in front of green hills, with the Mizo logo" loading="lazy" decoding="async"></button><span>Souvenir</span></li>
+        </ul>
+        <button class="sc-zoom sc-flatlay" type="button" data-full="assets/showcase/brand-flatlay.webp" data-cap="The full brand kit">
+          <img src="assets/showcase/brand-flatlay.webp" alt="Flat lay of the whole Mizo brand kit: hoodies, backpack, bottle, souvenir, stationery, tickets and wristbands" loading="lazy" decoding="async">
+        </button>
+      </div>
+
+      <!-- Campaign -->
+      <div class="sc-campaign" id="scCampaign">
+        <div class="sc-campaign__pin">
+          <div class="sc-campaign__head">
+            <p class="eyebrow">Campaign design</p>
+            <h3 class="display">Call of the Fests</h3>
+            <p>Three invitations — <em>Dance among the Hills</em>, <em>Dress Up in Mizo Colours</em> and <em>Stay a little Longer</em> — across posters, press, billboards and social media.</p>
+          </div>
+          <div class="sc-campaign__track" id="scTrack" tabindex="0" aria-label="Campaign designs, scroll sideways">
+            <figure class="sc-panel sc-panel--xl">
+              <button class="sc-zoom" type="button" style="aspect-ratio: 1800 / 1060" data-full="assets/showcase/poster-wall.webp" data-cap="Posters"><img src="assets/showcase/poster-wall.webp" alt="Three framed campaign posters on a gallery wall: Dance among the Hills Mizoram, Dress Up in Mizo Colours, Stay a little Longer" loading="lazy" decoding="async"></button>
+              <figcaption><b>01</b> Posters</figcaption>
+            </figure>
+            <figure class="sc-panel">
+              <button class="sc-zoom" type="button" style="aspect-ratio: 1250 / 834" data-full="assets/showcase/press-dance.webp" data-cap="Newspaper ad — Dance among the Hills"><img src="assets/showcase/press-dance.webp" alt="Newspaper ad: Dance among the Hills, Mizoram, with Cheraw dancers above misty hills" loading="lazy" decoding="async"></button>
+              <figcaption><b>02</b> Newspaper ad</figcaption>
+            </figure>
+            <figure class="sc-panel">
+              <button class="sc-zoom" type="button" style="aspect-ratio: 1250 / 834" data-full="assets/showcase/press-dress-up.webp" data-cap="Newspaper ad — Dress Up in Mizo Colours"><img src="assets/showcase/press-dress-up.webp" alt="Newspaper ad: Dress Up in Mizo Colours, with women in puan beside a loom" loading="lazy" decoding="async"></button>
+              <figcaption><b>03</b> Newspaper ad</figcaption>
+            </figure>
+            <figure class="sc-panel">
+              <button class="sc-zoom" type="button" style="aspect-ratio: 1259 / 844" data-full="assets/showcase/billboard-dress-up.webp" data-cap="Billboard — Dress Up in Mizo Colours"><img src="assets/showcase/billboard-dress-up.webp" alt="City billboard: Dress Up in Mizo Colours" loading="lazy" decoding="async"></button>
+              <figcaption><b>04</b> Billboard</figcaption>
+            </figure>
+            <figure class="sc-panel sc-panel--xl">
+              <button class="sc-zoom" type="button" style="aspect-ratio: 1698 / 1147" data-full="assets/showcase/billboard-stay.webp" data-cap="Billboard — Stay a little Longer"><img src="assets/showcase/billboard-stay.webp" alt="Highway billboard: Stay a little Longer, Live like a Local, with a stilt house at Sialsuk" loading="lazy" decoding="async"></button>
+              <figcaption><b>05</b> Billboard</figcaption>
+            </figure>
+            <figure class="sc-panel sc-panel--xl">
+              <button class="sc-zoom" type="button" style="aspect-ratio: 1800 / 1202" data-full="assets/showcase/social.webp" data-cap="Social media"><img src="assets/showcase/social.webp" alt="Instagram posts from the campaign shown on a phone and as a row of tiles" loading="lazy" decoding="async"></button>
+              <figcaption><b>06</b> Social media</figcaption>
+            </figure>
+          </div>
+          <div class="sc-progress" aria-hidden="true"><i id="scProgress"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox for showcase designs -->
+    <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Design preview" hidden>
+      <div class="lb__backdrop" data-lb-close></div>
+      <figure class="lb__fig">
+        <img id="lbImg" alt="">
+        <figcaption id="lbCap"></figcaption>
+      </figure>
+      <button type="button" class="flip__close lb__close" data-lb-close aria-label="Close preview">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <!-- ========== STAGE 6 · CLOSING ========== -->
+    <section class="closing" id="closing" aria-labelledby="closingTitle">
+      <div class="closing__stage" id="closingStage">
+        <!-- Full-screen landscape -->
+        <div class="closing__land" aria-hidden="true">
+          <img src="assets/img/06.webp" alt="" id="closingImg" loading="lazy" decoding="async">
+        </div>
+        <!-- Opening copy over the landscape -->
+        <div class="closing__intro" id="closingIntro">
+          <p class="eyebrow">Mizoram, North-East India</p>
+          <p class="closing__big" aria-hidden="true">Call of the Fests</p>
+        </div>
+        <!-- The logo returns: cream closes in, leaving the hills inside the O -->
+        <svg class="closing__svg" id="closingSvg" aria-hidden="true" preserveAspectRatio="none">
+          <defs>
+            <mask id="oHoleEnd" maskUnits="userSpaceOnUse">
+              <rect x="0" y="0" width="100%" height="100%" fill="#fff"/>
+              <polygon class="js-o2" fill="#000" points="186.12,48.74 196.91,59.55 186.14,69.77 175.27,59.53"/>
+            </mask>
+          </defs>
+          <rect class="closing__field" x="0" y="0" width="100%" height="100%" mask="url(#oHoleEnd)"/>
+          <g class="js-o2" id="closingLogo"></g>
+        </svg>
+        <!-- Final lock-up -->
+        <div class="closing__final" id="closingFinal">
+          <h2 class="visually-hidden" id="closingTitle">Mizo — Call of the Fests</h2>
+          <p class="closing__tagline">Call of the Fests</p>
+          <p class="closing__line">Discover the culture. Experience the traditions.<br>Find your own path through the hills.</p>
+          <div class="closing__cta">
+            <a class="cx-btn" href="#map">Plan your route</a>
+            <button class="closing__ghost" type="button" data-open-book>Read the brandbook</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="assets/brand/logo-primary.svg" alt="Mizo" width="132" height="53">
+        <p>An offbeat cultural destination in North-East India, for travellers who want more than the familiar trail.</p>
+      </div>
+      <nav class="site-footer__col" aria-label="Explore">
+        <h3>Explore</h3>
+        <a href="#map">Map &amp; routes</a>
+        <a href="#culture">Culture</a>
+        <a href="#brandbook">Brandbook</a>
+        <a href="#showcase">Showcase</a>
+      </nav>
+      <div class="site-footer__col">
+        <h3>Follow Mizoram Tourism</h3>
+        <ul class="socials">
+          <li><a href="https://www.instagram.com/mizoram_tourism/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a></li>
+          <li><a href="https://www.facebook.com/OfficialMizoramTourism" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.2h2.4l.4-2.9h-2.8V9.1c0-.8.3-1.4 1.4-1.4h1.5V5.1c-.3 0-1.1-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.1H8.1v2.9h2.4V21z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/channel/UCaz55YTq__Lp2JR6DMoNHkw" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></li>
+          <li><a href="https://twitter.com/Mizoram_Tourism" target="_blank" rel="noopener" aria-label="X, formerly Twitter (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.3l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a></li>
+        </ul>
+        <a class="site-footer__web" href="https://www.mizoramtourism.com" target="_blank" rel="noopener">mizoramtourism.com ↗</a>
+      </div>
+      <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Back to top</span>
+      </button>
+    </div>
+    <div class="site-footer__legal">
+      <p>© 2026 Mizo · Brand identity by Nafisa Topiwala.</p>
+      <p>Map data © OpenStreetMap contributors, OpenFreeMap · Terrain: AWS Terrain Tiles · Photo credits shown with each image.</p>
+    </div>
+    <div class="textile-footer" aria-hidden="true"></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/culture.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js" defer></script>
+  <script src="js/brandbook.js" defer></script>
+  <script src="js/showcase.js" defer></script>
+  <script src="js/closing.js" defer></script>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+  <script src="js/map-config.js" defer></script>
+  <script src="js/map-data.js" defer></script>
+  <script src="js/map-geo.js" defer></script>
+  <script src="js/map.js" defer></script>
+<script>
+window.addEventListener('load',()=>{
+  const log=[]; window.addEventListener('error',e=>log.push('ERR '+e.message));
+  setTimeout(()=>{ document.getElementById('skipBtn')?.click(); },500);
+  setTimeout(()=>{ document.getElementById('map').scrollIntoView(); window.dispatchEvent(new Event('scroll')); },2500);
+  setTimeout(()=>{
+    const m=window.__map; let n=0;
+    try{ n=m? m.queryRenderedFeatures().length:0 }catch(e){log.push('Q '+e.message)}
+    const r={proto:location.protocol, geo:!!window.MIZO_GEO, map:!!m, loaded:m&&m.loaded(), hasDistricts:m&&!!m.getSource('districts'), feats:n, markers:document.querySelectorAll('.pin').length, log};
+    const pre=document.createElement('pre'); pre.id='PROBE'; pre.textContent=JSON.stringify(r); document.body.appendChild(pre);
+  },14000);
+});
+</script></body>
+</html>
